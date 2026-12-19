@@ -1,0 +1,23 @@
+# Environment variables
+.env
+
+# .NET build output
+bin/
+obj/
+*.user
+.vs/
+TestResults/
+
+# Downloaded embedding model and the local vector index (rebuilt on startup)
+backend/RagChatbot/models/
+backend/RagChatbot/vector_db/
+
+# Frontend tooling
+frontend/node_modules/
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
